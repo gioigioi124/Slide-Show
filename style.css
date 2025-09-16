@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+  font-family: lexend, Arial, Helvetica, sans-serif;
+}
+h1 {
+  background-color: rgb(42, 173, 206);
+  max-width: 80vw;
+  text-align: center;
+  margin: 0 auto;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+}
+.container {
+  display: flex;
+  width: 100vw;
+}
+.panel {
+  height: 80vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  margin: 10px;
+  flex: 1;
+  position: relative;
+}
+.panel h3 {
+  position: absolute;
+  font-size: 24px;
+  margin: 0;
+  bottom: 20px;
+  left: 10px;
+  opacity: 0;
+}
+.panel.active {
+  flex: 10;
+  transition: flex 0.5s;
+}
+.panel.active h3 {
+  opacity: 1;
+  transition: opacity 0.5s 0.2s;
+}
+@media (max-width: 720px) {
+  .panel:nth-of-type(n + 4) {
+    display: none;
+  }
+}
